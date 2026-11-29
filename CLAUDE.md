@@ -12,6 +12,9 @@ Canal YouTube de desenvolvimento pessoal/profissional de Manoel Gonçalves. Cont
 6. Não confundir hipótese com dado; não inventar métricas, scores vidIQ, ofertas ou preços.
 7. Crítico, prático, pragmático. Teste pequeno e executável > mais planejamento.
 
+## ICP (realinhado 29/11/2026)
+"Adulto em construção": pessoa física com responsabilidades reais que sente distância entre a vida atual e a desejada. **Não** é dono de empresa, gestor ou RH (isso é Genoma). Detalhes: `contexto/01_DOCUMENTOS_CONTEXTO/DESENVOLVE_MAIS_ICP_REALINHADO_2026-11-29.pdf`.
+
 ## Estado em 11/11/2026
 - 6 vídeos publicados; destaques: "Eu sei, mas não faço" (169 views) e "O que você não vê" (162).
 - vidIQ: canal não autorizado; sem créditos até 01/12/2026.

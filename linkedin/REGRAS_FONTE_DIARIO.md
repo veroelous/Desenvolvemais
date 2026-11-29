@@ -1,5 +1,15 @@
 # Fontes e regras dos posts do LinkedIn
 
+## Para quem falamos (ICP realinhado em 29/11/2026 — ver `contexto/01_DOCUMENTOS_CONTEXTO/DESENVOLVE_MAIS_ICP_REALINHADO_2026-11-29.pdf`)
+- **ICP central: o adulto em construção.** Pessoa física, economicamente ativa, com responsabilidades reais, que sente distância entre a vida atual e a que quer construir. Quer clareza, direção e coerência; reconhece padrões que a travam.
+- Portas de entrada (hipóteses, não segmentos validados): profissionais em busca de direção; autônomos e liberais; pessoas em transição; pessoas que querem sair do automático.
+- **NÃO é o público:** dono de empresa, gestor de equipe, RH, comprador de consultoria (território da Genoma); quem busca tratamento clínico; consumidor de motivação passiva.
+- Tradução de linguagem: dono sobrecarregado → pessoa sobrecarregada; gestor que não delega → pessoa que não organiza prioridades; empresa dependente do dono → pessoa presa a padrões; crescimento empresarial → crescimento pessoal e profissional; liderança de equipes → autoliderança; decisões empresariais → decisões de vida e carreira.
+- Começar pelo problema reconhecível, não pelo livro/método/ferramenta. A referência explica; a experiência do Manoel dá concretude; termina numa ação observável.
+- Tese: "Existe uma vida só" — demonstrar com decisões concretas, não só como slogan.
+- Manoel trabalha sozinho, de forma independente: não falar como dono de empresa estruturada nem citar "meu trabalho com empresas" como credencial do Desenvolve Mais.
+- CTA: conversa individual de orientação pelo WhatsApp. Sem promessa clínica, sem preço inventado.
+
 ## Duas fontes, mesmo peso (decisão do Manoel em 25/11/2026)
 1. **Vídeos do Desenvolve Mais** — "ali também é o ouro"; é o que mais tem a ver com o LinkedIn. Cada vídeo rende vários posts (um por descoberta/bloco), e o post pode apontar para o vídeo.
    Vídeos publicados até 11/11/2026: "Eu sei, mas não faço"; "O que você não vê" (ser bom em algo não basta); "O teste de 7 dias"; "Como saber se você está no caminho certo"; "Por que escrever um diário"; "Ikigai – 4 perguntas para começar"; "O Poder do Hábito" (gatilho → rotina → recompensa); "As Armas da Persuasão" (reciprocidade, coerência, prova social). Conferir no canal quais saíram depois.
