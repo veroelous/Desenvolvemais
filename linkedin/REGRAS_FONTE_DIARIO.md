@@ -55,7 +55,7 @@ Escrever como ele fala nos vídeos, não como "post de LinkedIn". Marcas reais t
 - 1 linha em branco entre parágrafos, frases curtas, emojis pontuais (👉 ✅ ❌ 🔸 💬 📲), sem poluir.
 - Fecha com pergunta ao leitor + convite curto para o WhatsApp (https://wa.me/5512991337474) + 3 hashtags.
 - O convite vai no corpo do post (o mLabs não publica 1º comentário no LinkedIn).
-- Arte 1080x1350 gerada por `artes/gerar.js` (estilo das thumbs; sem foto até o Manoel enviar fotos reais).
+- Arte 1080x1350 na **identidade D+** (guia em `carrosseis/README.md`): gerar com `node linkedin/artes/gerar_post_dmais.js <lote.json>`, campos por post: `tema`, `kicker`, `titulo`, `frase`. Fundo cinza-papel, Inter 800, laranja só no rótulo, logo pequeno no cabeçalho (nunca em destaque). O modelo antigo (`gerar_lote.js`, azul/ciano/amarelo) está aposentado desde 30/11/2026.
 - Não inventar histórias, números, clientes ou resultados.
 
 ## Agenda
