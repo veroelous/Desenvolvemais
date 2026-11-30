@@ -38,6 +38,18 @@ separando o pessoal do profissional. **Todo lote passa pela aprovação dele ant
 - Perguntas de reflexão que o próprio Manoel se fez, quando servem ao leitor.
 - Referências bíblicas com moderação (o LinkedIn é do Desenvolve Mais; fé pode embasar o tom, não ser o assunto).
 
+## Voz do Manoel (pedido de 29/11/2026: "trabalha cada vez mais a minha forma de falar")
+Escrever como ele fala nos vídeos, não como "post de LinkedIn". Marcas reais tiradas das transcrições:
+- Conversa direta com o leitor: "Deixa eu te fazer uma pergunta…", "Pensa comigo…", "Vou dar um exemplo.", "E aí eu te pergunto…"
+- Checagens e pausas: "Percebe?", "tá?", "né?", "beleza?", "olha só que interessante", "presta atenção numa coisa".
+- Admite a própria dificuldade antes de ensinar: "Comigo, se eu não tomar cuidado, acontece toda hora.", "Estou falando de mim.", "Eu também caio nessa."
+- Repetição para martelar: "o tempo vai passar… daqui seis meses vão ter passado seis meses… o tempo vai passar."
+- Exemplos de vida comum (emprego ruim que a pessoa reclama mas não atualiza o currículo; abrir negócio e passar meses escolhendo o nome e o logo; WhatsApp e Instagram na hora da tarefa).
+- Fechamentos curtos e firmes: "Não basta saber o que precisa ser feito, é preciso começar a fazer.", "Existe uma vida só."
+- Contrastes e humor leve ("um pode ser corintiano e o outro palmeirense dentro da mesma casa").
+- Evitar: tom de guru/coach de palco, jargão corporativo, frases de efeito genéricas, listas frias sem a conversa em volta.
+- Sempre que possível, usar uma frase que ele realmente disse no vídeo (entre aspas ou parafraseada de perto).
+
 ## Formato dos posts
 - Voz do Manoel (skill estilo-manoel), adaptada ao LinkedIn: direto, caloroso, perguntas, imagens do cotidiano.
 - 1 linha em branco entre parágrafos, frases curtas, emojis pontuais (👉 ✅ ❌ 🔸 💬 📲), sem poluir.
