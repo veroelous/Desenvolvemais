@@ -59,4 +59,4 @@ Escrever como ele fala nos vídeos, não como "post de LinkedIn". Marcas reais t
 - Não inventar histórias, números, clientes ou resultados.
 
 ## Agenda
-- 1 post por dia, 8h (Brasília), LinkedIn pessoal "Manoel Gonçalves" (perfil mLabs "Planejamento", canal linkedin_personal).
+- 1 post por dia, 15h (Brasília) — mudado de 8h para 15h pelo Manoel em 30/11/2026, LinkedIn pessoal "Manoel Gonçalves" (perfil mLabs "Planejamento", canal linkedin_personal).
