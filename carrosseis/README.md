@@ -6,8 +6,20 @@ Adaptado para a D+ **sem** o nome nem o logo do jornal: o lugar da marca foi ocu
 ## Como fazer um novo carrossel
 1. Copie a pasta `2026-12_por-que-voce-diz-sim/` e dê um novo nome (`AAAA-MM_tema`).
 2. Edite os textos no `carrossel.html` (cada `<section class="slide">` é um slide).
-3. Coloque as fotos reais em `fotos/` com os nomes usados no HTML. Enquanto a foto não existir, aparece um espaço listrado com a descrição.
+3. **Sem fotos (padrão):** use os blocos tipográficos abaixo no lugar da foto. **Com fotos:** parta de `com-fotos.html` e coloque as imagens em `fotos/`.
 4. Gere os PNGs: `node carrosseis/gerar.js carrosseis/<pasta>` → saem em `<pasta>/png/` (1080×1440).
+   Para outro arquivo: `node carrosseis/gerar.js carrosseis/<pasta> com-fotos.html`.
+
+## Blocos sem foto (substituem a imagem)
+| Bloco | Classe | Quando usar |
+|---|---|---|
+| Destaque escuro | `.destaque` + `.gigante` ou `.frase` | capa, a pergunta/frase-chave do carrossel |
+| Destaque claro | `.destaque.claro` | contraste/conceito (ex.: "Influência ≠ manipulação") |
+| Pensamento | `.destaque` com `.frase` entre aspas | o que a pessoa pensa na hora (cena reconhecível) |
+| Escada | `.escada` (3 degraus) | algo que cresce aos poucos |
+| Eco | `.eco` (frase repetida sumindo) | "todo mundo", repetição, padrão automático |
+
+Regra: no máximo um bloco escuro grande por slide; o laranja só numa palavra ou num sinal.
 
 ## Identidade (não mudar sem decidir)
 | Elemento | Valor |

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Gera os PNGs (1080x1440) de um carrossel D+.
-// Uso: node carrosseis/gerar.js carrosseis/<pasta-do-carrossel>
+// Uso: node carrosseis/gerar.js carrosseis/<pasta> [arquivo.html]  (padrão: carrossel.html)
 // Saída: <pasta>/png/slide-01.png, slide-02.png, ...
 const path = require('path');
 const fs = require('fs');
@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 
 (async () => {
   const pasta = path.resolve(process.argv[2] || '.');
-  const html = path.join(pasta, 'carrossel.html');
+  const html = path.join(pasta, process.argv[3] || 'carrossel.html');
   if (!fs.existsSync(html)) { console.error('Não achei', html); process.exit(1); }
   const saida = path.join(pasta, 'png');
   fs.mkdirSync(saida, { recursive: true });

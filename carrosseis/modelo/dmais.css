@@ -115,3 +115,36 @@ body { font-family: "Inter", system-ui, sans-serif; color: var(--tinta); -webkit
 /* utilitários de espaçamento */
 .mt-s { margin-top: 24px; } .mt-m { margin-top: 40px; } .mt-l { margin-top: 56px; }
 .mb-m { margin-bottom: 40px; }
+
+/* =========================================================
+   BLOCOS SEM FOTO — usam o espaço que seria da foto.
+   Servem para qualquer carrossel quando não houver imagem.
+   ========================================================= */
+
+/* Destaque: frase grande dentro de um bloco escuro (ou claro) */
+.destaque {
+  background: var(--tinta); color: #fff; border-radius: var(--raio);
+  padding: 56px 56px 60px; display: flex; flex-direction: column; justify-content: flex-end;
+}
+.destaque .rotulo { font-size: 22px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #9A9A9A; margin-bottom: auto; }
+.destaque .frase { font-size: 64px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+.destaque .frase em { font-style: normal; color: var(--acento); }
+.destaque .gigante { font-size: 220px; font-weight: 800; letter-spacing: -0.06em; line-height: .86; }
+.destaque .apoio { font-size: 30px; color: #BDBDBD; margin-top: 22px; line-height: 1.3; }
+.destaque.claro { background: var(--card); color: var(--tinta); }
+.destaque.claro .rotulo, .destaque.claro .apoio { color: var(--suave); }
+
+/* Escada: mostra algo que cresce aos poucos (ex.: sim pequeno → sim grande) */
+.escada { display: flex; align-items: flex-end; gap: 18px; }
+.escada > div { flex: 1; background: var(--card); border-radius: var(--raio); padding: 28px 26px; display: flex; flex-direction: column; justify-content: flex-end; }
+.escada > div:last-child { background: var(--tinta); color: #fff; }
+.escada .tit { font-size: 40px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+.escada .leg { font-size: 24px; color: var(--suave); margin-top: 10px; line-height: 1.3; }
+.escada > div:last-child .leg { color: #BDBDBD; }
+
+/* Eco: a mesma frase repetida, sumindo — sensação de "todo mundo" */
+.eco { display: flex; flex-direction: column; justify-content: center; gap: 6px; overflow: hidden; }
+.eco p { font-size: 58px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.12; white-space: nowrap; }
+.eco p:nth-child(1) { opacity: .12; } .eco p:nth-child(2) { opacity: .25; }
+.eco p:nth-child(3) { opacity: .45; } .eco p:nth-child(4) { opacity: .7; }
+.eco p:last-child { opacity: 1; color: var(--acento); }

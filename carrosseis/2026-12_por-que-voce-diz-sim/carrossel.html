@@ -7,14 +7,12 @@
 </head>
 <body>
 <!--
-  Carrossel D+ — "Por que você diz SIM quando queria dizer NÃO?"
-  Ligado ao vídeo do Cialdini (reciprocidade, compromisso/coerência, prova social).
-  FOTOS: coloque os arquivos em ./fotos/ com os nomes abaixo; enquanto não existirem,
-  aparece o espaço listrado com a descrição da foto que falta.
+  Carrossel D+ — "Por que você diz SIM quando queria dizer NÃO?" — versão SEM FOTOS.
+  (A versão com espaços para foto está em com-fotos.html.)
 -->
 <main class="carrossel">
 
-<!-- 01 · CAPA -->
+<!-- 01 · CAPA — destaque escuro no lugar da foto -->
 <section class="slide">
   <div class="topo">
     <div class="esq"><span>Comportamento</span><span class="div"></span><span>Série Persuasão</span></div>
@@ -23,9 +21,9 @@
   <div class="marca marca-gigante">D<b>+</b><small>Desenvolve<br>Mais</small></div>
   <div class="kicker mt-l">As armas da persuasão · na prática</div>
   <h1 class="titulo titulo-capa">Por que você diz SIM quando queria dizer NÃO?</h1>
-  <div class="foto cresce mt-m">
-    <span>Foto real: Manoel com o livro<br>(mesma luz/roupa do vídeo)</span>
-    <img src="fotos/capa.jpg" onerror="this.remove()">
+  <div class="destaque cresce mt-m">
+    <div class="rotulo">Responda com sinceridade</div>
+    <div class="gigante" style="font-size:180px">Você<br>escolheu<em style="font-style:normal;color:var(--acento)">?</em></div>
   </div>
   <div class="rodape">
     <span>Com Manoel Gonçalves</span>
@@ -57,15 +55,15 @@
   </div>
 </section>
 
-<!-- 03 · MECANISMO 1 — foto no topo + citação -->
+<!-- 03 · RECIPROCIDADE — o pensamento que aparece na hora -->
 <section class="slide">
   <div class="topo">
     <div class="esq"><span class="marca marca-mini">D<b>+</b></span><span class="div"></span><span>Comportamento</span></div>
     <span class="pag">03/08</span>
   </div>
-  <div class="foto mt-m" style="height:520px">
-    <span>Foto: Manoel explicando<br>(frame do vídeo, bloco reciprocidade)</span>
-    <img src="fotos/reciprocidade.jpg" onerror="this.remove()">
+  <div class="destaque mt-m" style="height:500px">
+    <div class="rotulo">O que passa na cabeça</div>
+    <div class="frase">“Ele foi tão legal comigo… <em>como vou dizer não?</em>”</div>
   </div>
   <div class="kicker mt-l">Mecanismo 1 · Reciprocidade</div>
   <h2 class="titulo">Recebi,<br>então devo</h2>
@@ -76,7 +74,7 @@
   </div>
 </section>
 
-<!-- 04 · MECANISMO 2 — texto + foto + card largo -->
+<!-- 04 · COMPROMISSO — escada do sim -->
 <section class="slide">
   <div class="topo">
     <div class="esq"><span class="marca marca-mini">D<b>+</b></span><span class="div"></span><span>Comportamento</span></div>
@@ -85,17 +83,15 @@
   <div class="kicker mt-l">Mecanismo 2 · Compromisso e coerência</div>
   <h2 class="titulo">Já disse sim uma vez. Agora vou até o fim.</h2>
   <p class="corpo">A gente não gosta de parecer incoerente. Então um sim pequeno vai puxando o próximo — mesmo quando a situação já mudou.</p>
-  <div class="foto cresce mt-m">
-    <span>Foto: situação de trabalho / reunião<br>(imagem real ou frame do vídeo)</span>
-    <img src="fotos/coerencia.jpg" onerror="this.remove()">
+  <div class="escada cresce mt-l">
+    <div style="height:38%"><div class="tit">“Só dessa vez”</div><div class="leg">o sim pequeno</div></div>
+    <div style="height:62%"><div class="tit">“Já que eu fiz antes…”</div><div class="leg">o sim por coerência</div></div>
+    <div style="height:100%"><div class="tit">“Agora não dá para voltar atrás”</div><div class="leg">o sim que você não queria</div></div>
   </div>
-  <div class="card card-largo mt-s">
-    <div class="num">1º sim</div>
-    <div class="leg">é o que abre a porta<br>para o pedido maior</div>
-  </div>
+  <div class="rodape"><span>Cada degrau parece pequeno</span></div>
 </section>
 
-<!-- 05 · MECANISMO 3 — foto lateral + palavra gigante -->
+<!-- 05 · PROVA SOCIAL — eco do "todo mundo" + card gigante -->
 <section class="slide">
   <div class="topo">
     <div class="esq"><span class="marca marca-mini">D<b>+</b></span><span class="div"></span><span>Comportamento</span></div>
@@ -104,11 +100,17 @@
   <div class="kicker mt-l">Mecanismo 3 · Prova social</div>
   <h2 class="titulo">Se todo mundo está fazendo…</h2>
   <p class="corpo">…deve estar certo, né? Quando a gente está inseguro, <strong>olha para os outros</strong> antes de olhar para dentro.</p>
-  <div class="cresce mt-m" style="display:grid;grid-template-columns:1.36fr 1fr;gap:24px">
-    <div class="foto"><span>Foto vertical:<br>Manoel ou cena<br>do vídeo</span><img src="fotos/prova-social.jpg" onerror="this.remove()"></div>
-    <div class="card card-gigante"><div class="num">Todos</div><div class="leg">não é um bom motivo para você</div></div>
+  <div class="eco cresce mt-m">
+    <p>todo mundo comprou</p>
+    <p>todo mundo aceitou</p>
+    <p>todo mundo está indo</p>
+    <p>todo mundo disse sim</p>
+    <p>e você, quer?</p>
   </div>
-  <div class="rodape"><span>Agora, o que fazer com isso</span></div>
+  <div class="card card-largo">
+    <div class="num">Todos</div>
+    <div class="leg">não é um bom motivo<br>para você</div>
+  </div>
 </section>
 
 <!-- 06 · APLICAÇÃO — lista de 3 perguntas -->
@@ -131,26 +133,26 @@
   </div>
 </section>
 
-<!-- 07 · NUANCE — foto + 2 cards -->
+<!-- 07 · NUANCE — destaque claro + 2 cards -->
 <section class="slide">
   <div class="topo">
     <div class="esq"><span class="marca marca-mini">D<b>+</b></span><span class="div"></span><span>Comportamento</span></div>
     <span class="pag">07/08</span>
   </div>
-  <div class="foto mt-m" style="height:500px">
-    <span>Foto: Manoel em conversa<br>(expressão natural, sem caricatura)</span>
-    <img src="fotos/nuance.jpg" onerror="this.remove()">
+  <div class="destaque claro mt-m" style="height:440px">
+    <div class="rotulo">Cuidado com o exagero</div>
+    <div class="gigante" style="font-size:112px">Influência<br><em style="font-style:normal;color:var(--acento)">≠</em> manipulação</div>
   </div>
-  <div class="kicker mt-l">Cuidado com o exagero</div>
-  <h2 class="titulo">Nem toda influência é manipulação</h2>
-  <p class="corpo">Ser influenciado faz parte da vida. O problema é <strong>decidir no automático</strong> e depois carregar um sim que não era seu.</p>
+  <div class="kicker mt-l">A diferença</div>
+  <h2 class="titulo">O problema não é ser influenciado</h2>
+  <p class="corpo">Isso faz parte da vida. O problema é <strong>decidir no automático</strong> e depois carregar um sim que não era seu.</p>
   <div class="cards c2 mt-m">
     <div class="card"><div class="tit">Persuasão</div><div class="leg">te dá motivos e deixa você escolher</div></div>
     <div class="card"><div class="tit">Pressão</div><div class="leg">tira o seu tempo de pensar</div></div>
   </div>
 </section>
 
-<!-- 08 · FECHAMENTO — foto + citação + CTA escuro -->
+<!-- 08 · FECHAMENTO — destaque claro + CTA escuro -->
 <section class="slide">
   <div class="topo">
     <div class="esq"><span class="marca marca-mini">D<b>+</b></span><span class="div"></span><span>Comportamento</span></div>
@@ -159,9 +161,9 @@
   <div class="kicker mt-l">Vídeo completo no canal</div>
   <h2 class="titulo">Da vida no automático para uma vida com direção</h2>
   <p class="corpo">No vídeo eu conto um sim que eu mesmo me arrependi — e como cada um desses mecanismos aparece no dia a dia.</p>
-  <div class="foto cresce mt-m">
-    <span>Foto: Manoel olhando para a câmera</span>
-    <img src="fotos/final.jpg" onerror="this.remove()">
+  <div class="destaque claro cresce mt-m">
+    <div class="rotulo">Na próxima vez</div>
+    <div class="frase" style="font-size:76px">Respira. Pergunta.<br><em>Depois responde.</em></div>
   </div>
   <div class="cta mt-m">
     <div>
