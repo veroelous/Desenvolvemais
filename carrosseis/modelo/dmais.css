@@ -148,3 +148,7 @@ body { font-family: "Inter", system-ui, sans-serif; color: var(--tinta); -webkit
 .eco p:nth-child(1) { opacity: .12; } .eco p:nth-child(2) { opacity: .25; }
 .eco p:nth-child(3) { opacity: .45; } .eco p:nth-child(4) { opacity: .7; }
 .eco p:last-child { opacity: 1; color: var(--acento); }
+
+/* ---------- Assinatura com o logo oficial (discreta, só no cabeçalho) ---------- */
+.assina { display: flex; align-items: center; gap: 14px; color: var(--tinta); font-weight: 600; }
+.assina img { height: 40px; width: auto; display: block; }

@@ -1,7 +1,7 @@
 # Carrosséis D+ — guia da identidade
 
 Modelo: carrossel editorial de "conteúdo de marca" (referência: carrossel MegaFreio / BB Empresas, 8 slides).
-Adaptado para a D+ **sem** o nome nem o logo do jornal: o lugar da marca foi ocupado pela marca tipográfica "D+".
+Adaptado para a D+ **sem** o nome nem o logo do jornal. O logo da D+ aparece só como detalhe, no cabeçalho.
 
 ## Como fazer um novo carrossel
 1. Copie a pasta `2026-12_por-que-voce-diz-sim/` e dê um novo nome (`AAAA-MM_tema`).
@@ -32,10 +32,10 @@ Regra: no máximo um bloco escuro grande por slide; o laranja só numa palavra o
 | Cards | `#F7F7F5`, cantos de 28px, número/palavra grande + legenda cinza |
 | Citação | barra laranja de 6px à esquerda, frase em 44px negrito, autoria em cinza |
 | Fotos | cantos de 28px, foto real (nunca rosto inventado) |
-| Cabeçalho | marca D+ · divisor · tema …… `02/08` |
+| Cabeçalho | logo + Desenvolve Mais · divisor · tema …… `02/08` |
 | Rodapé | legenda curta à esquerda · "Arraste →" à direita |
 | Último slide | card preto de chamada com botão circular branco |
-| Marca | "D" em serifa (DM Serif Display) + "+" laranja. **Provisória**: trocar por `<img class="logo-mini">` quando existir logo oficial |
+| Marca | **Logo oficial (silhueta de braços erguidos)**, sempre pequeno: 40px no cabeçalho, ao lado de "Desenvolve Mais". **Nunca em destaque.** Arquivos em `modelo/marca/`: `circulo.png` (padrão), `figura.png`, e versões `-branco` para fundo escuro. A marca tipográfica "D+" saiu de uso |
 
 ## Os 7 layouts disponíveis (no exemplo)
 1. **Capa**: marca gigante, rótulo, título grande, foto grande.
