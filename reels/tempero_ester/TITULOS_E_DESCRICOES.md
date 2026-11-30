@@ -95,7 +95,11 @@ Você faz o seu tempero ou usa o de mercado? 👇
 ## Notas de publicação
 
 - **Ordem sugerida:** o short 1 (gancho mais forte) primeiro, depois o principal, depois os shorts 2 e 3, com um ou dois dias entre eles.
-- **Capa:** usar o frame do braço firmando o triturador (00:00 do short 1 / 00:00 do principal) ou a Ester segurando o pote pronto.
+- **Capa:** cada vídeo já abre com uma capa (0,6 s, quadro congelado com título grande, texto dentro do recorte 3:4 da grade). No Instagram, escolher o frame 00:00 como capa; no YouTube Shorts, também o primeiro frame.
+  - Principal: "TEMPERO DA SEMANA / COM UMA MÃO SÓ" (Ester segurando o pote pronto)
+  - Short 1: "SEGURA. APOIA. / E NADA VAI PRO CHÃO"
+  - Short 2: "DESCASCAR ALHO / COM UMA MÃO SÓ" (alho descascado na mão)
+  - Short 3: "SEU FILHO TIRA / A CEBOLA DO PRATO?"
 - **Música:** os cortes saem só com o áudio original. Se quiser trilha, adicionar pela biblioteca do Instagram/YouTube, com volume baixo, porque a fala dela é o centro.
 - **Conversa de fundo:** o trecho do meio do vídeo bruto (≈7 a 12 min) tem conversa familiar com nomes. Nada dele entrou nos cortes.
 - **Fixar comentário:** "O próximo é a carne com alho filetado. Quer ver?" (ela promete esse vídeo no bruto, em 19:58; só fixar se for gravar mesmo).
