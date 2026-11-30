@@ -1,0 +1,43 @@
+# Carrosséis D+ — guia da identidade
+
+Modelo: carrossel editorial de "conteúdo de marca" (referência: carrossel MegaFreio / BB Empresas, 8 slides).
+Adaptado para a D+ **sem** o nome nem o logo do jornal: o lugar da marca foi ocupado pela marca tipográfica "D+".
+
+## Como fazer um novo carrossel
+1. Copie a pasta `2026-12_por-que-voce-diz-sim/` e dê um novo nome (`AAAA-MM_tema`).
+2. Edite os textos no `carrossel.html` (cada `<section class="slide">` é um slide).
+3. Coloque as fotos reais em `fotos/` com os nomes usados no HTML. Enquanto a foto não existir, aparece um espaço listrado com a descrição.
+4. Gere os PNGs: `node carrosseis/gerar.js carrosseis/<pasta>` → saem em `<pasta>/png/` (1080×1440).
+
+## Identidade (não mudar sem decidir)
+| Elemento | Valor |
+|---|---|
+| Formato | 1080×1440 (3:4), margem lateral de 80px |
+| Fundo | `#ECECEA` (cinza-papel), igual em todos os slides |
+| Títulos | Inter 800, tracking −3,5%, entrelinha 1,0; 72px (capa 80px) |
+| Corpo | Inter 400, 34px, `#2B2B2B`; destaques em **negrito** preto |
+| Rótulo (kicker) | Inter 600, 24px, CAIXA ALTA, espaçado, `#DB4721`: **o único uso de cor** |
+| Cards | `#F7F7F5`, cantos de 28px, número/palavra grande + legenda cinza |
+| Citação | barra laranja de 6px à esquerda, frase em 44px negrito, autoria em cinza |
+| Fotos | cantos de 28px, foto real (nunca rosto inventado) |
+| Cabeçalho | marca D+ · divisor · tema …… `02/08` |
+| Rodapé | legenda curta à esquerda · "Arraste →" à direita |
+| Último slide | card preto de chamada com botão circular branco |
+| Marca | "D" em serifa (DM Serif Display) + "+" laranja. **Provisória**: trocar por `<img class="logo-mini">` quando existir logo oficial |
+
+## Os 7 layouts disponíveis (no exemplo)
+1. **Capa**: marca gigante, rótulo, título grande, foto grande.
+2. **Gancho**: título + corpo + 3 cards + citação.
+3. **Foto no topo + citação**: um mecanismo/ideia.
+4. **Texto + foto + card largo**: palavra/número com legenda.
+5. **Foto vertical + card gigante**: um número ou palavra de impacto.
+6. **Lista numerada**: perguntas/passos (o slide mais salvável).
+7. **Foto + 2 cards**: contraste (ex.: persuasão × pressão).
+8. **Fechamento**: título + foto + chamada escura.
+
+## Regras de conteúdo
+- Um slide = uma ideia. Título curto (até ~8 palavras), corpo com 1 ou 2 frases.
+- Voz do Manoel: conversa direta ("pensa comigo", "percebe?", "tá?"), admite a própria dificuldade antes de ensinar.
+- Não inventar números, citações atribuídas a pessoas reais ou ofertas. Nada de preço enquanto a oferta não estiver fechada.
+- Chamada final: convite honesto para conversa de orientação (WhatsApp na bio / descrição).
+- Slide em vídeo (como o 07 do modelo): dá para fazer depois com o mesmo layout e um `<video>` dentro de `.foto`, exportando em MP4.

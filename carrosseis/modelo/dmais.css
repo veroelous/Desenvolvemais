@@ -1,0 +1,117 @@
+/* =========================================================
+   D+ (Desenvolve Mais) — sistema visual de carrosséis
+   Formato: 1080 x 1440 (3:4, Instagram/LinkedIn)
+   Base: estrutura editorial "conteúdo de marca" (fundo papel,
+   tipografia Inter pesada, acento laranja só em rótulos).
+   ========================================================= */
+
+@font-face { font-family: "Inter"; font-weight: 400; src: url("fontes/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; src: url("fontes/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; src: url("fontes/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; src: url("fontes/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 800; src: url("fontes/inter-latin-800-normal.woff2") format("woff2"); }
+@font-face { font-family: "DM Serif Display"; font-weight: 400; src: url("fontes/dm-serif-display-latin-400-normal.woff2") format("woff2"); }
+
+:root {
+  --papel: #ECECEA;      /* fundo de todos os slides */
+  --card: #F7F7F5;       /* caixas de número / destaque */
+  --tinta: #151515;      /* títulos, números, card escuro */
+  --texto: #2B2B2B;      /* corpo */
+  --suave: #5E5E5E;      /* cabeçalho, legendas, rodapé */
+  --linha: #C9C9C5;      /* divisor do cabeçalho */
+  --acento: #DB4721;     /* rótulo (kicker), barra de citação, "+" da marca */
+  --marca: #151515;      /* cor do "D" da marca — troque se a D+ tiver cor oficial */
+  --raio: 28px;
+  --margem: 80px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #9a9a96; }
+body { font-family: "Inter", system-ui, sans-serif; color: var(--tinta); -webkit-font-smoothing: antialiased; }
+
+/* Pré-visualização no navegador: slides empilhados. O gerador fotografa cada .slide. */
+.carrossel { display: flex; flex-direction: column; align-items: center; gap: 40px; padding: 40px 0; }
+
+.slide {
+  width: 1080px; height: 1440px; flex: none;
+  background: var(--papel);
+  padding: 64px var(--margem) 66px;
+  display: flex; flex-direction: column;
+  position: relative; overflow: hidden;
+}
+
+/* ---------- Marca D+ (tipográfica, provisória até existir logo oficial) ---------- */
+.marca { font-family: "DM Serif Display", Georgia, serif; color: var(--marca); line-height: .8; letter-spacing: -0.02em; white-space: nowrap; }
+.marca b { font-family: "Inter"; font-weight: 800; color: var(--acento); font-size: .78em; margin-left: .03em; }
+.marca-gigante { font-size: 200px; display: flex; align-items: flex-end; gap: 22px; margin-top: 52px; }
+.marca-gigante small { font-family: "Inter"; font-size: 30px; font-weight: 600; letter-spacing: .02em; color: var(--marca); line-height: 1.15; padding-bottom: 18px; }
+.marca-mini { font-size: 54px; }
+/* Quando houver logo oficial: <img class="logo-mini" src="marca/logo.svg"> no lugar de .marca-mini */
+.logo-mini { height: 44px; width: auto; display: block; }
+
+/* ---------- Cabeçalho ---------- */
+.topo { display: flex; align-items: center; justify-content: space-between; height: 56px; font-size: 24px; color: var(--suave); }
+.topo .esq { display: flex; align-items: center; gap: 20px; }
+.topo .div { width: 1.5px; height: 32px; background: var(--linha); }
+.topo .pag { color: var(--tinta); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* ---------- Texto ---------- */
+.kicker { font-size: 24px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); margin-bottom: 22px; }
+.titulo { font-size: 72px; font-weight: 800; line-height: 1.0; letter-spacing: -0.035em; color: var(--tinta); }
+.titulo-capa { font-size: 80px; line-height: 1.0; }
+.corpo { font-size: 34px; line-height: 1.4; color: var(--texto); margin-top: 26px; letter-spacing: -0.003em; }
+.corpo strong { font-weight: 700; color: var(--tinta); }
+
+/* ---------- Foto (com espaço reservado quando a imagem ainda não existe) ---------- */
+.foto {
+  position: relative; border-radius: var(--raio); overflow: hidden;
+  background: repeating-linear-gradient(135deg, #DCDCD8 0 22px, #E3E3DF 22px 44px);
+  display: flex; align-items: center; justify-content: center;
+}
+.foto > span { font-size: 22px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #8A8A85; text-align: center; padding: 0 40px; line-height: 1.5; }
+.foto > img, .foto > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.cresce { flex: 1 1 auto; min-height: 0; }
+
+/* ---------- Cards ---------- */
+.cards { display: grid; gap: 20px; }
+.cards.c2 { grid-template-columns: 1fr 1fr; }
+.cards.c3 { grid-template-columns: 1fr 1fr 1fr; }
+.card { background: var(--card); border-radius: var(--raio); padding: 34px 32px 36px; }
+.card .num { font-size: 76px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
+.card .tit { font-size: 44px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; }
+.card .leg { font-size: 26px; line-height: 1.3; color: var(--suave); margin-top: 14px; }
+
+/* Card largo: número/palavra à esquerda, legenda à direita */
+.card-largo { display: flex; align-items: center; gap: 36px; padding: 34px 36px; }
+.card-largo .num { font-size: 76px; flex: none; }
+.card-largo .leg { margin-top: 0; font-size: 27px; }
+
+/* Card gigante (número ou palavra enorme ao pé do card) */
+.card-gigante { display: flex; flex-direction: column; justify-content: flex-end; padding: 36px 32px 40px; }
+.card-gigante .num { font-size: 132px; letter-spacing: -0.05em; }
+.card-gigante .leg { font-size: 29px; }
+
+/* Lista numerada em cards */
+.lista { display: flex; flex-direction: column; gap: 22px; }
+.lista .card { display: flex; gap: 28px; align-items: flex-start; padding: 40px 38px; }
+.lista .n { font-size: 34px; font-weight: 800; color: var(--acento); width: 44px; flex: none; padding-top: 4px; font-variant-numeric: tabular-nums; }
+.lista p { font-size: 38px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+
+/* ---------- Citação ---------- */
+.citacao { border-left: 6px solid var(--acento); padding: 4px 0 6px 34px; }
+.citacao p { font-size: 44px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
+.citacao cite { display: block; font-style: normal; font-size: 24px; color: var(--suave); margin-top: 14px; }
+
+/* ---------- Card escuro de chamada (último slide) ---------- */
+.cta { background: var(--tinta); color: #fff; border-radius: var(--raio); padding: 40px 44px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.cta .t { font-size: 36px; font-weight: 700; letter-spacing: -0.02em; }
+.cta .s { font-size: 24px; color: #BDBDBD; margin-top: 8px; }
+.cta .seta { width: 84px; height: 84px; border-radius: 50%; background: #fff; flex: none; display: flex; align-items: center; justify-content: center; }
+
+/* ---------- Rodapé ---------- */
+.rodape { margin-top: auto; display: flex; align-items: center; justify-content: space-between; font-size: 24px; color: var(--suave); padding-top: 28px; }
+.arraste { display: flex; align-items: center; gap: 14px; color: var(--tinta); font-weight: 600; }
+
+/* utilitários de espaçamento */
+.mt-s { margin-top: 24px; } .mt-m { margin-top: 40px; } .mt-l { margin-top: 56px; }
+.mb-m { margin-bottom: 40px; }
