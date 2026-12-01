@@ -152,3 +152,16 @@ body { font-family: "Inter", system-ui, sans-serif; color: var(--tinta); -webkit
 /* ---------- Assinatura com o logo oficial (discreta, só no cabeçalho) ---------- */
 .assina { display: flex; align-items: center; gap: 14px; color: var(--tinta); font-weight: 600; }
 .assina img { height: 40px; width: auto; display: block; }
+
+/* ---------- Roteiro (ROTEIRO_DHO aplicado a carrossel) ---------- */
+/* Re-gancho no rodapé: a frase que puxa para o próximo slide */
+.regancho { color: var(--tinta); font-weight: 600; }
+.regancho::after { content: " →"; color: var(--acento); }
+/* CTA leve de comentário (cedo no carrossel) */
+.comenta { display: inline-flex; align-items: center; gap: 12px; background: var(--tinta); color: #fff; font-weight: 600; font-size: 24px; padding: 12px 22px; border-radius: 999px; }
+.comenta b { color: var(--acento); font-weight: 800; }
+/* Palavra-chave do WhatsApp dentro do CTA escuro */
+.cta .palavra { color: var(--acento); font-weight: 800; letter-spacing: .02em; }
+/* Exercício: linhas para escrever */
+.lista.exercicio .card { flex-direction: column; align-items: stretch; gap: 0; padding: 32px 36px 30px; }
+.exercicio .linha { height: 2px; background: #D5D5D0; margin-top: 44px; }

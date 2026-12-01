@@ -3,6 +3,8 @@
 Modelo: carrossel editorial de "conteúdo de marca" (referência: carrossel MegaFreio / BB Empresas, 8 slides).
 Adaptado para a D+ **sem** o nome nem o logo do jornal. O logo da D+ aparece só como detalhe, no cabeçalho.
 
+**Conteúdo:** siga o `ROTEIRO_CARROSSEL.md` (gancho, promessa, 3 blocos, exercício, fechamento). Exemplo completo: `2026-12_sei-mas-nao-faco/`.
+
 ## Como fazer um novo carrossel
 1. Copie a pasta `2026-12_por-que-voce-diz-sim/` e dê um novo nome (`AAAA-MM_tema`).
 2. Edite os textos no `carrossel.html` (cada `<section class="slide">` é um slide).
