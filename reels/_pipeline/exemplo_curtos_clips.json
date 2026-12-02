@@ -1,0 +1,100 @@
+[
+ {
+  "id": "P1-01",
+  "part": 1,
+  "a": 30.62,
+  "b": 126.42,
+  "slug": "parteira-silencio",
+  "title": "A parteira ficou em silêncio",
+  "pre": 0.0
+ },
+ {
+  "id": "P1-02",
+  "part": 1,
+  "a": 320.45,
+  "b": 403.11,
+  "slug": "mae-nao-facilitava",
+  "title": "Minha mãe não passava a mão na minha cabeça"
+ },
+ {
+  "id": "P1-03",
+  "part": 1,
+  "a": 454.84,
+  "b": 495.97,
+  "slug": "matar-um-leao",
+  "title": "A cada dia eu tinha que matar um leão"
+ },
+ {
+  "id": "P1-04",
+  "part": 1,
+  "a": 505.31,
+  "b": 565.8,
+  "slug": "outro-mundo",
+  "title": "Como se eu fosse de outro mundo"
+ },
+ {
+  "id": "P1-05",
+  "part": 1,
+  "a": 566.64,
+  "b": 626.61,
+  "slug": "nao-me-fazia-bem",
+  "title": "Aquilo não me fazia bem"
+ },
+ {
+  "id": "P1-06",
+  "part": 1,
+  "a": 233.37,
+  "b": 319.59,
+  "slug": "avo-e-o-trem",
+  "title": "Meu avô fazia todas as minhas vontades"
+ },
+ {
+  "id": "P2-01",
+  "part": 2,
+  "a": 0.0,
+  "b": 80.3,
+  "slug": "eu-batia",
+  "title": "Eu não chorava, eu batia"
+ },
+ {
+  "id": "P2-02",
+  "part": 2,
+  "a": 90.02,
+  "b": 166.88,
+  "slug": "isso-era-legal",
+  "title": "Isso era legal? Eu sei que não"
+ },
+ {
+  "id": "P2-03",
+  "part": 2,
+  "a": 244.2,
+  "b": 321.56,
+  "slug": "prova-trocada",
+  "title": "A prova trocada na oitava série"
+ },
+ {
+  "id": "P2-04",
+  "part": 2,
+  "a": 328.96,
+  "b": 415.26,
+  "slug": "fazer-parte-do-grupo",
+  "title": "Por que eu não podia fazer parte daquele grupo?",
+  "pre": 0.0
+ },
+ {
+  "id": "P2-05",
+  "part": 2,
+  "a": 486.78,
+  "b": 552.58,
+  "slug": "criou-uma-casca",
+  "title": "Você também criou uma casca para se defender?"
+ },
+ {
+  "id": "P2-06",
+  "part": 2,
+  "a": 552.96,
+  "b": 629.92,
+  "slug": "nao-precisa-ser-perfeito",
+  "title": "Você não tem que ser perfeito em tudo"
+ }
+]

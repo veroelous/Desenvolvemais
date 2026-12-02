@@ -31,3 +31,10 @@ Arquivo final, prévia leve (640 px, crf 32), `.srt`, e um `.md` com título + 2
 - `anullsrc` causou "NaN" no AAC; usar `anoisesrc=a=0.00003` ou `aevalsrc=0`.
 - Os tempos por palavra do Whisper esticam as palavras depois de pausas: detectar silêncio pelo áudio (`silencedetect`), não pelas palavras.
 - Preview de 360p para mandar ao usuário; o final fica na pasta (fora do git: `*.mp4`).
+
+## Vídeos curtos horizontais (montar_curtos.py)
+Corta "melhores momentos" de um vídeo longo mantendo o mesmo acabamento. Entrada: `clips.json` (id, parte, início e fim em segundos do bruto, slug, título) e as transcrições/áudio de cada parte; `textos.json` (descrição, legenda curta, hashtags, ordem sugerida).
+- **Escolha dos trechos:** fim e começo ajustados para limite de frase (palavra após `. ? !`); ~40 a 95 s; priorizar trechos que contêm uma frase em destaque.
+- **Capa:** a tarja com o título já está visível no 1º quadro (sem fade-in) e some aos ~5 s; cartão final de 2,4 s ("vídeo completo no canal").
+- **Cuidados:** cortar só palavras da própria frase (`pre`: 0 quando a palavra anterior termina colada), nada de palavra solta da frase anterior na legenda, sem fragmentos < 3 s depois de cortar silêncios.
+- **Entrega:** vídeos em `reels/curtos/parte{N}/ID_slug.mp4` (fora do git), `TITULOS_E_DESCRICOES_curtos.md` e `programacao_curtos.csv` (colunas vazias de data, plataforma e status para a programação) via `gerar_textos_curtos.py`.
