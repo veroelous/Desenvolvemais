@@ -1,0 +1,20 @@
+{"chapters":[
+ {"t":0.0,"title":"Quando riam de mim","icon":"shield"},
+ {"t":27.6,"title":"Os apelidos","icon":"chat"},
+ {"t":80.3,"title":"Revidar","icon":"flame"},
+ {"t":128.1,"title":"Sem a palavra bullying","icon":"book"},
+ {"t":183.8,"title":"Precisar ser aceita","icon":"people2"},
+ {"t":250.5,"title":"Oitava série","icon":"pencil"},
+ {"t":331.9,"title":"Quem eu era","icon":"person"},
+ {"t":374.1,"title":"Os grupinhos","icon":"family"},
+ {"t":419.5,"title":"Outra casca: o perfeccionismo","icon":"star"},
+ {"t":490.3,"title":"Você também criou uma casca?","icon":"heart"},
+ {"t":548.1,"title":"A vida foi me ensinando","icon":"stairs"},
+ {"t":599.1,"title":"O mundo adulto","icon":"sun"}],
+ "quotes":[
+ {"text":"Eu precisava ser aceita.","start":["eu","precisava","ser"],"end":["precisava","ser","aceita"],"after":197.0},
+ {"text":"Qual que era realmente a minha identidade?","start":["qual","que","era"],"end":["minha","identidade"],"after":350.0},
+ {"text":"Outra casca que eu fui criando foi ser uma pessoa muito certinha, muito perfeccionista.","start":["outra","casca","que"],"end":["muito","perfeccionista"],"after":419.0},
+ {"text":"Você criou uma casca para poder se defender de alguma forma.","start":["você","criou","uma","casca"],"end":["defender","de","alguma","forma"],"after":505.0},
+ {"text":"A vida foi me ensinando a ser uma pessoa forte.","start":["vida","ela","foi"],"end":["pessoa","forte"],"after":548.0},
+ {"text":"Você não tem que ser perfeito em tudo o que você faz.","start":["você","não","tem"],"end":["o","que","você","faz"],"after":618.0}]}
