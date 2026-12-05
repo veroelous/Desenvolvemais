@@ -165,3 +165,22 @@ body { font-family: "Inter", system-ui, sans-serif; color: var(--tinta); -webkit
 /* Exercício: linhas para escrever */
 .lista.exercicio .card { flex-direction: column; align-items: stretch; gap: 0; padding: 32px 36px 30px; }
 .exercicio .linha { height: 2px; background: #D5D5D0; margin-top: 44px; }
+
+/* ---------- Formato 4:5 (Instagram feed) ---------- */
+.slide.r45 { height: 1350px; padding-top: 58px; padding-bottom: 58px; }
+
+/* ---------- Roda da Vida (SVG desenhado por modelo/roda.js) ---------- */
+.roda { display: flex; align-items: center; justify-content: center; }
+.roda svg { width: 100%; height: 100%; overflow: visible; }
+
+/* Escala 0–10 por área (folha de notas) */
+.notas { display: flex; flex-direction: column; gap: 14px; }
+.notas .lin { display: grid; grid-template-columns: 260px 1fr; align-items: center; background: var(--card); border-radius: 18px; padding: 18px 24px; }
+.notas .area { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+.notas .esc { display: grid; grid-template-columns: repeat(11, 1fr); gap: 6px; }
+.notas .esc span { height: 50px; border-radius: 12px; border: 2px solid #D5D5D0; font-size: 20px; font-weight: 600; color: #A3A39E; display: flex; align-items: center; justify-content: center; }
+
+/* Chips de pergunta */
+.chips { display: flex; flex-wrap: wrap; gap: 12px; }
+.chips span { background: var(--card); border-radius: 999px; padding: 14px 24px; font-size: 26px; font-weight: 700; letter-spacing: -0.015em; }
+.chips span.escuro { background: var(--tinta); color: #fff; }
