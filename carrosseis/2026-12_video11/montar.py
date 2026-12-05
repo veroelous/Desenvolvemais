@@ -19,6 +19,10 @@ VIDEO = '<span>Vídeo completo no YouTube · link na bio</span>'
 SEGUIR = ('<div class="cta mt-s"><div><div class="t">Segue a Desenvolve Mais</div>'
           '<div class="s">Uma ideia por semana para trabalhar com direção, não no automático</div></div>' + SETA + '</div>')
 
+VIDEO_LI = '<span>Vídeo completo no YouTube · link no primeiro comentário</span>'
+SEGUIR_LI = ('<div class="cta mt-s"><div><div class="t">Me segue aqui no LinkedIn</div>'
+             '<div class="s">Uma ideia por semana para trabalhar com direção, não no automático</div></div>' + SETA + '</div>')
+
 
 def lista(itens, cls="lista"):
     return f'<div class="{cls}">' + "".join(
@@ -58,6 +62,9 @@ def montar(pasta, titulo, tema, slides):
     d = BASE / pasta
     d.mkdir(exist_ok=True)
     (d / "carrossel.html").write_text("".join(html), encoding="utf-8")
+    # Versão LinkedIn: sem "link na bio" (o link do YouTube vai no 1º comentário) e CTA para seguir o perfil pessoal
+    li = "".join(html).replace(VIDEO, VIDEO_LI).replace(SEGUIR, SEGUIR_LI)
+    (d / "carrossel-linkedin.html").write_text(li, encoding="utf-8")
     print("ok", pasta, n, "slides")
 
 

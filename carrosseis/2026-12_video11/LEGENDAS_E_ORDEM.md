@@ -133,6 +133,23 @@ Manda para o seu sócio, gestor ou RH.
 
 ---
 
+## LinkedIn: agendado na mLabs (perfil pessoal, 7h)
+
+Versão LinkedIn de cada carrossel: `cN_*/carrossel-linkedin.pdf` (gerada de `carrossel-linkedin.html`). Muda só o último slide: "link no primeiro comentário" e "Me segue aqui no LinkedIn". A legenda é a mesma de cima, com a linha "▶️ Vídeo completo no YouTube: link no primeiro comentário".
+
+| Dia | Carrossel |
+|---|---|
+| seg 07/12 | c3 laranjas |
+| ter 08/12 | c2 chama ele |
+| qua 09/12 | c6 conversa com o gestor |
+| qui 10/12 | c7 competente e travado |
+| sex 11/12 | c1 ocupado não é crescer |
+| seg 14/12 | c4 proativo não é sem limite |
+| ter 15/12 | c8 crescer pra onde |
+| qua 16/12 | c5 dono cobra iniciativa |
+
+**Primeiro comentário (manual, logo depois de publicar):** `Vídeo completo: https://www.youtube.com/watch?v=VH8haAtUToA`
+
 ## Revisar antes de postar
 - **Frases que são nossas, não suas:** "Quanto mais ele resolve, mais preso fica" (c2); "Iniciativa é sobre como você pensa, não sobre quanto você aguenta" (c4); "Não é carreira, é espera" (c6); "Iniciativa não se cobra, se cria espaço para ela" (c5); "Se ele não sabe, ele está trabalhando no escuro" (c5); a pergunta das férias de 30 dias (c2); o exemplo "assumir a supervisão da minha área em 12 meses" (c8). O resto vem da sua fala no vídeo. Troque o que não soar como você.
 - **Último slide:** todos dizem "Vídeo completo no YouTube · link na bio". Confira se a bio do @canaldesenvolvemais tem o link.
