@@ -171,6 +171,95 @@ Escolhi pelo critério que o próprio chat usou (identificação imediata, dor s
 
 ---
 
+## 3.1 Banco ampliado: boas frases formuladas pelo assistente
+
+Estas são frases do assistente que se apoiam no que o Manoel vinha contando e que eu considero fortes. Todas são **[IA]**, salvo indicação. A marca **(N)** significa **neutra**: não tem vocabulário religioso e já serve em post/vídeo sem adaptar. As sem marca usam linguagem de fé.
+
+### A. Direção, rota e foco (o eixo mais ligado ao canal)
+- Deus não te quer no automático. Te quer no estratégico. *(a mais próxima de "vida no automático → vida com direção")*
+- A vida precisa ser vivida com propósito, não no automático. **(N)**
+- Não comece o dia buscando força. Comece buscando direção. **(N)**
+- Visão sem direção é só aceleração sem propósito. **(N)**
+- Eu não ajo por desespero. Eu ajo com direção. **(N)**
+- Eu decido com clareza. Estrutura vem antes da escala. **(N)**
+- Eu não sacrifico o essencial pelo urgente. **(N)**
+- Hoje eu não começo nada novo. Eu fecho o que já comecei. **(N)** *(boa contra dispersão)*
+- Hoje eu transformo conversa em decisão. **(N)**
+- Eu não me guio pelo que estou sentindo hoje. **(N)**
+- Quem respeita o processo de hoje constrói a década de amanhã. **(N)**
+- Depois do diagnóstico, a empresa não precisa de mais confusão. Precisa de direção. **(N)**
+- Movimento precisa virar proposta clara; proposta clara, contrato; contrato, recebimento. **(N)**
+- Paz confirma direção. Caixa confirma modelo. **(N)**
+- Paz com estrutura, direção com caixa, propósito com entrega vendável. **(N)**
+
+### B. Testar ideias sem se enganar (serve ao método do canal)
+- Não mate a ideia. Mas também não a canonize. **(N, adaptada de uma frase sobre o próprio projeto)**
+- Uma hipótese não precisa de fé menor. Precisa de teste melhor. **(N)**
+- Não vamos tentar provar que a ideia é boa. Vamos tentar descobrir se ela é boa. **(N)**
+- Examinar não é duvidar. É proteger o propósito da ilusão. **(N, reformulada)**
+- Não confunda convicção, entusiasmo e evidência. **(N)**
+- Isso me aproxima ou me afasta do que eu realmente quero? *(a pergunta-filtro que o assistente usava)* **(N)**
+- Quanto mais ideias, mais ocupação. A pergunta é: isso constrói ou só ocupa? **(N, reformulada)**
+- "Conte as ovelhas": que conteúdo funciona? Quem chega? Quem permanece? **(N, aplicada ao canal)**
+
+### C. Esperança com chão (sem prometer solução rápida)
+- Não espere o cenário ideal para começar a construir fielmente.
+- Deus tinha um plano. Mas o plano incluía décadas de processo.
+- Esperança não é garantia de solução rápida. É confiança suficiente para continuar vivendo fielmente enquanto a solução demora.
+- Fidelidade não é ficar parado até a situação mudar. É continuar construindo corretamente enquanto ela não mudou.
+- Você não precisa gostar da estação para ser fiel dentro dela.
+- Buscar Deus não substitui construir. Construir não substitui buscar Deus.
+- Nem todo deserto é sinal de erro. Alguns são caminho de formação.
+- Não despreze o primeiro feixe só porque o celeiro ainda não está cheio.
+- O primeiro feixe não enche o celeiro, mas prova que a colheita começou.
+- Um dia de cada vez, mas não sem direção. Com calma, mas não parado. **(N)**
+- Eu não preciso estar forte para continuar. **(N)**
+- Eu não preciso carregar tudo de uma vez. **(N)**
+- Eu não nego a realidade, mas também não sou governado por ela. **(N)**
+
+### D. Firmeza, identidade e dentro × fora
+- Eu não estou atrasado. Estou sendo moldado.
+- Eu não estou parado. Estou sendo preparado.
+- Não é intensidade. É permanência. **(N)**
+- Firmeza não é anestesia. É não deixar cada emoção puxar a vida para uma direção diferente. **(N)**
+- Integralidade não é fazer tudo. É não viver fragmentado. **(N)**
+- Não existe o profissional de um lado e o homem de fé do outro. *(ideia dele: "existe uma vida só")* **[M→IA]**
+- Primeiro junta. Depois estabiliza. **(N)**
+- Onde a paz volta, a visão clareia. **(N)**
+- Leveza não é ausência de peso. É presença de Deus.
+- Não deixe o tumulto de fora secar o rio de dentro. **(N)**
+- Descansar não porque tudo está resolvido, mas porque tudo está entregue.
+- Errar mostra que sou humano. Recomeçar mostra que Deus está comigo.
+- Eu honro o que vivi e preparo o que ainda vou viver. **(N)**
+- Você está acordando antes do futuro e indo encontrá-lo. **(N)** *(frase que o próprio assistente sugeriu guardar)*
+
+### E. Independência e ganho (sem fazer promessa de dinheiro)
+- Independência financeira, depois símbolos de independência. **(N)**
+- Independência não é isolamento. Parceria é boa; dependência única é risco. **(N, reformulada)**
+- Conquista e sustentação: as duas juntas. **(N)**
+- O YouTube é canal, não o negócio inteiro. **(N)**
+- Boa relação não substitui bom acordo. **(N)**
+- Eu foco no que gera resultado. Eu construo estabilidade. **(N)**
+- Eu decido o que merece espaço. O resto precisa justificar por que merece. **(N, reformulada)**
+
+### As 10 que eu mais recomendo desta lista
+1. Deus não te quer no automático. Te quer no estratégico. / **A vida precisa ser vivida com propósito, não no automático.**
+2. Uma hipótese não precisa de fé menor. Precisa de teste melhor.
+3. Não vamos tentar provar que a ideia é boa. Vamos tentar descobrir se ela é boa.
+4. Não comece o dia buscando força. Comece buscando direção.
+5. Esperança não é garantia de solução rápida. É confiança para continuar fielmente enquanto a solução demora.
+6. Fidelidade não é ficar parado até a situação mudar.
+7. Firmeza não é anestesia.
+8. Hoje eu não começo nada novo. Eu fecho o que já comecei.
+9. Você está acordando antes do futuro e indo encontrá-lo.
+10. Não despreze o primeiro feixe só porque o celeiro ainda não está cheio.
+
+**Por quê essas:** a 1 e a 4 conversam direto com a direção do canal; a 2 e a 3 resumem o método "hipótese, não dado"; a 5, 6 e 10 falam de espera sem romantizar; a 7, 8 e 9 são curtas e com cara de abertura de vídeo.
+
+**Como usar sem soar como texto escrito:** dizer a frase, pausar e explicar com um exemplo comum, como você faz nos vídeos ("pensa comigo", "percebe?").
+
+---
+
 ## 4. Ganchos de vídeo/post (hipóteses, sem promessa de resultado)
 
 | Gancho (título candidato) | Eixo | Pergunta que o vídeo responde |
