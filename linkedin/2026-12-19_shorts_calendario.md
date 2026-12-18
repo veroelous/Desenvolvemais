@@ -1,6 +1,6 @@
 # LinkedIn: vídeos curtos dos vídeos 14 a 17 (19/12 a 31/12/2026)
 
-**Status:** RASCUNHO, aguardando aprovação do Manoel. Nada agendado no mLabs.
+**Status:** AGENDADO no mLabs em 18/12/2026, após aprovação do Manoel ("Tá tudo aprovado, pode mandar bala"). 27 posts de vídeo no LinkedIn pessoal, conferidos com list_scheduled_posts (sem duplicatas).
 **Perfil:** LinkedIn pessoal "Manoel Gonçalves", via mLabs (`linkedin_personal`).
 **O que entra:** os 27 Shorts das pastas do Drive (YOUTUBE D+):
 
@@ -67,6 +67,8 @@ Conferência: vídeo 14 com 6 Shorts, vídeo 15 com 7, vídeo 16 com 7 e vídeo 
 ## Legendas
 
 ### sáb 19/12 · 09h · 16-s1 — `s1_nunca_e_tarde_depois_dos_40.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416723/edit
 **Título do vídeo:** Nunca é tarde: 3 hábitos que comecei depois dos 40
 
 Você não está velho demais pra mudar a sua vida. ⏳
@@ -83,6 +85,8 @@ Qual hábito você vem adiando pro "ano que vem"? 💬
 #DepoisDos40 #Hábitos #DesenvolvimentoPessoal
 
 ### sáb 19/12 · 19h · 15-s1 — `s1_sem_ligar_o_carro.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416740/edit
 **Título do vídeo:** Esperar ou dar o primeiro passo?
 
 Carro parado não vira. 🚗
@@ -101,6 +105,8 @@ Qual passo você está esperando o momento perfeito pra dar? 💬
 #PrimeiroPasso #Decisão #DesenvolvimentoPessoal
 
 ### dom 20/12 · 09h · 16-s4 — `s4_sem_vontade_de_treinar.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416752/edit
 **Título do vídeo:** Sem vontade de fazer exercício? Eu também
 
 Vou falar a verdade: eu nunca tenho vontade de fazer exercício. 😅
@@ -119,6 +125,8 @@ O que você faz mesmo sem vontade? 💬
 #Saúde #Disciplina #DepoisDos40
 
 ### dom 20/12 · 19h · 15-s6 — `s6_milagre_e_comecar.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416760/edit
 **Título do vídeo:** O milagre é começar
 
 Milagre não é o fim. É a jornada. ✨
@@ -137,6 +145,8 @@ Qual é a primeira página que você ainda não leu? 💬
 #Procrastinação #Começar #DesenvolvimentoPessoal
 
 ### seg 21/12 · 09h · 16-s7 — `s7_o_que_te_preocupava_ha_5_anos.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416780/edit
 **Título do vídeo:** Você lembra o que te preocupava há 5 anos?
 
 Você lembra quais eram as suas maiores preocupações há 5 anos? 🤔
@@ -155,6 +165,8 @@ O que te tirava o sono há 5 anos, e hoje nem passa pela cabeça? 💬
 #DiárioDeBordo #Autoconhecimento #FimDeAno
 
 ### seg 21/12 · 19h · 15-s2 — `s2_o_certo_pelo_duvidoso.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416809/edit
 **Título do vídeo:** Trocar o certo pelo duvidoso?
 
 O certo era pouquinho. O duvidoso podia ser melhor. 🤷‍♂️
@@ -173,6 +185,8 @@ Qual "certo que é pouquinho" está te segurando? 💬
 #TransiçãoDeCarreira #Decisão #Mudança
 
 ### ter 22/12 · 09h · 17-s1 — `s1_voce_nao_e_uma_maquina.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416814/edit
 **Título do vídeo:** Esgotado? Você não é uma máquina
 
 Quando você percebe, virou uma máquina de resolver problema. ⚙️
@@ -191,6 +205,8 @@ Quando foi a última vez que você parou de verdade? 💬
 #Esgotamento #SaúdeEmocional #UmaVidaSó
 
 ### ter 22/12 · 19h · 14-s6 — `s6_casa_de_ferreiro.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416827/edit
 **Título do vídeo:** Casa de ferreiro, espeto de pau
 
 "Manoel, se você já sabe tudo isso, por que não faz logo?" 🔨
@@ -209,6 +225,8 @@ O que você ensina pros outros e ainda não fez na sua casa? 💬
 #Procrastinação #Prioridades #DesenvolvimentoPessoal
 
 ### qua 23/12 · 09h · 16-s3 — `s3_antes_do_proximo_curso.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416851/edit
 **Título do vídeo:** Antes de comprar o próximo curso, responda isto
 
 Um desafio pra quem já está pensando no curso de 2027. 📚
@@ -227,6 +245,8 @@ Qual é a sua resposta? 💬
 #Aprendizado #Prática #Metas2027
 
 ### qua 23/12 · 19h · 16-s2 — `s2_obesidade_intelectual.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416868/edit
 **Título do vídeo:** Você sabe muito e não muda? Isso tem nome
 
 Eu chamo isso de obesidade intelectual. 🧠
@@ -245,6 +265,8 @@ Quanto do que você aprendeu em 2026 você usou de verdade? 💬
 #DesenvolvimentoPessoal #Conhecimento #Prática
 
 ### qui 24/12 · 09h · 15-s7 — `s7_deus_guia_quem_anda.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416888/edit
 **Título do vídeo:** Deus guia quem anda
 
 Véspera de Natal. Deixa eu te fazer uma pergunta. 🎄
@@ -263,6 +285,8 @@ O que você já sabe que precisa fazer? 💬
 #Fé #PrimeiroPasso #Natal
 
 ### qui 24/12 · 12h · 14-s5 — `s5_esses_dias_eu_tinha_20.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416895/edit
 **Título do vídeo:** Esses dias eu tinha 20 anos
 
 Esses dias eu tinha 20 anos. ⏱️
@@ -281,6 +305,8 @@ O que você desistiu cedo demais? 💬
 #Persistência #Fracasso #DesenvolvimentoPessoal
 
 ### sex 25/12 · 09h · 16-s5 — `s5_o_corpo_que_vai_te_levar.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416906/edit
 **Título do vídeo:** De que adianta tantos projetos se você não cuida da saúde?
 
 De que adianta construir tantos projetos pro futuro se eu não cuidar do corpo que vai me levar até lá? 🎁
@@ -299,6 +325,8 @@ Qual cuidado com você mesmo vai entrar na sua lista de 2027? 💬
 #Saúde #UmaVidaSó #Natal
 
 ### sex 25/12 · 19h · 16-s6 — `s6_tiozinho_de_80_anos.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416929/edit
 **Título do vídeo:** Ele tem quase 80 anos e me deu uma lição
 
 Enquanto eu gravava, um senhor de quase 80 anos deu umas cinco voltas em mim na praça. 👴🏃
@@ -317,6 +345,8 @@ Quem é a pessoa mais velha que te inspira a continuar? 💬
 #Inspiração #Evolução #DepoisDos40
 
 ### sáb 26/12 · 09h · 14-s4 — `s4_o_feito_e_melhor_que_o_perfeito.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416943/edit
 **Título do vídeo:** O feito é melhor que o perfeito
 
 O perfeito que está só no papel não sai da gaveta. 🗄️
@@ -335,6 +365,8 @@ Qual "um dia" você vai transformar em data em 2027? 💬
 #Metas2027 #Procrastinação #FimDeAno
 
 ### sáb 26/12 · 19h · 15-s4 — `s4_grave_o_primeiro_video.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416957/edit
 **Título do vídeo:** Comece sem a estrutura certa
 
 A minha trava era gravar o primeiro vídeo. 🎥
@@ -353,6 +385,8 @@ O que você está esperando ter a estrutura certa pra começar? 💬
 #Começar #Atitude #DesenvolvimentoPessoal
 
 ### dom 27/12 · 09h · 17-s3 — `s3_isso_nao_e_dedicacao.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416965/edit
 **Título do vídeo:** Esgotamento não é dedicação
 
 "Eu estou me dedicando." 😮‍💨
@@ -371,6 +405,8 @@ Nesse recesso, você descansou ou só mudou de cansaço? 💬
 #Esgotamento #Família #FimDeAno
 
 ### dom 27/12 · 19h · 15-s3 — `s3_tres_horas_pra_chegar.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375416989/edit
 **Título do vídeo:** Como sair da zona de conforto sem ter certeza de tudo
 
 Não dá pra ter clareza total. 🚌
@@ -387,6 +423,8 @@ O que você está esperando ter certeza pra mudar? 💬
 #ZonaDeConforto #Carreira #Recomeço
 
 ### seg 28/12 · 09h · 15-s5 — `s5_pedro_esperando_o_mar.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417019/edit
 **Título do vídeo:** A fé que dá o primeiro passo
 
 Imagina se Pedro ficasse parado no barco esperando o mar ficar perfeito. 🌊
@@ -403,6 +441,8 @@ Faltam 4 dias pra 2027. Você vai continuar esperando o mar acalmar? 💬
 #Fé #PrimeiroPasso #FimDeAno
 
 ### seg 28/12 · 19h · 14-s1 — `s1_iphone_com_a_parede_rachada.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417345/edit
 **Título do vídeo:** iPhone de 8 mil com a parede rachada em casa?
 
 Celular novo de 8 mil reais com a parede rachada em casa. 📱
@@ -421,6 +461,8 @@ O que está rachado aí e você vem empurrando? 💬
 #Prioridades #Organização #FimDeAno
 
 ### ter 29/12 · 09h · 17-s7 — `s7_4_perguntas_para_todo_dono.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417353/edit
 **Título do vídeo:** 4 perguntas que todo mundo que carrega o trabalho nas costas precisa responder
 
 No vídeo eu falo com quem tem negócio. Mas a última pergunta serve pra qualquer pessoa. 🏠
@@ -437,6 +479,8 @@ Responde com honestidade, antes de fechar o ano. 💬
 #UmaVidaSó #Família #FimDeAno
 
 ### ter 29/12 · 19h · 17-s2 — `s2_mais_preso_que_empregado.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417362/edit
 **Título do vídeo:** Busquei liberdade e fiquei mais preso
 
 Tem gente que mudou de vida pra ter liberdade e hoje vive mais preso do que antes. 🔒
@@ -455,6 +499,8 @@ O que te prende hoje e você chama de liberdade? 💬
 #Liberdade #Esgotamento #SaúdeEmocional
 
 ### qua 30/12 · 09h · 17-s4 — `s4_caixa_sem_descanso.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417384/edit
 **Título do vídeo:** Crescendo por fora e desmoronando por dentro
 
 Não adianta ter dinheiro e não ter descanso. 💼
@@ -473,6 +519,8 @@ O que você ganhou em 2026, e o que perdeu pra ganhar? 💬
 #Paz #Família #FimDeAno
 
 ### qua 30/12 · 12h · 17-s6 — `s6_nao_idolatre_sua_empresa.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417412/edit
 **Título do vídeo:** Quando o trabalho vira um ídolo na sua vida
 
 O trabalho é importante. Mas não pode virar um deus. ⚖️
@@ -489,6 +537,8 @@ O que ocupou o centro da sua vida em 2026? 💬
 #Fé #Prioridades #UmaVidaSó
 
 ### qua 30/12 · 19h · 17-s5 — `s5_o_que_a_planilha_nao_mostra.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417418/edit
 **Título do vídeo:** O que a planilha não mostra
 
 A planilha mostra quanto entrou e quanto saiu. 📊
@@ -507,6 +557,8 @@ O que o seu balanço de 2026 não mostra? 💬
 #Direção #SaúdeEmocional #FimDeAno
 
 ### qui 31/12 · 09h · 14-s3 — `s3_quarto_da_bagunca.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417433/edit
 **Título do vídeo:** Você tem um quarto da bagunça?
 
 A gente tem um lugar em casa que chama de "quarto da bagunça". 📦
@@ -523,6 +575,8 @@ Aí eu pensei: não dá. Eu tenho que arrumar a minha vida.
 #Organização #Réveillon #FimDeAno
 
 ### qui 31/12 · 12h · 14-s2 — `s2_o_diabo_mora_na_bagunca.mp4`
+
+Agendado: https://publish.mlabs.io/schedule/375417453/edit
 **Título do vídeo:** O diabo mora na bagunça
 
 Uma frase forte pra fechar o ano. 🧹
