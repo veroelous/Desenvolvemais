@@ -59,7 +59,7 @@ Escrever como ele fala nos vídeos, não como "post de LinkedIn". Marcas reais t
 - Não inventar histórias, números, clientes ou resultados.
 
 ## Agenda
-- 1 post por dia, 15h (Brasília) — mudado de 8h para 15h pelo Manoel em 30/11/2026, LinkedIn pessoal "Manoel Gonçalves" (perfil mLabs "Planejamento", canal linkedin_personal).
+- 1 post por dia, **18h** (Brasília). O horário foi de 8h para 15h em 30/11/2026 e de 15h para 18h em 27/12/2026, sempre por decisão do Manoel. O motivo da última troca: o mLabs não recomenda 15h em nenhum dia, e às 18h ele consegue responder os comentários na primeira hora. LinkedIn pessoal "Manoel Gonçalves" (perfil mLabs "Planejamento", canal linkedin_personal).
 
 ## Ajuste por dados (27/12/2026, teste de 30 dias, de 02/01 a 31/01/2027)
 Base: relatório do painel de análise, em `dados/2026-12-27_relatorio_linkedin_resumo.md`. Em 90 dias foram 10.100 impressões, 90 reações e 3 comentários. Os posts das 15h tiveram de 116 a 257 impressões cada e de 0 a 1 reação: há gente vendo e quase ninguém reage.
