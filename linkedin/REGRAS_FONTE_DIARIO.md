@@ -60,3 +60,17 @@ Escrever como ele fala nos vídeos, não como "post de LinkedIn". Marcas reais t
 
 ## Agenda
 - 1 post por dia, 15h (Brasília) — mudado de 8h para 15h pelo Manoel em 30/11/2026, LinkedIn pessoal "Manoel Gonçalves" (perfil mLabs "Planejamento", canal linkedin_personal).
+
+## Ajuste por dados (27/12/2026, teste de 30 dias, de 02/01 a 31/01/2027)
+Base: relatório do painel de análise, em `dados/2026-12-27_relatorio_linkedin_resumo.md`. Em 90 dias foram 10.100 impressões, 90 reações e 3 comentários. Os posts das 15h tiveram de 116 a 257 impressões cada e de 0 a 1 reação: há gente vendo e quase ninguém reage.
+
+O que valia antes e o que vale agora, durante o teste:
+1. **História antes de lição.** Primeira pessoa, com cena, número ou fato concreto já na 1ª linha ("Em 2018 eu subi num palco…", "Uma mulher de 47 anos…"). A lição vem no fim, numa frase.
+2. **Texto corrido.** De 120 a 220 palavras. No máximo uma lista curta por post, e só se ajudar. No máximo 2 ou 3 emojis.
+3. **Sem link externo no corpo.** Isso substitui a regra antiga do WhatsApp no corpo. O convite fica assim: "Se quiser conversar sobre isso, me chama aqui no LinkedIn" (ou "comenta CONVERSA que eu te chamo"). O WhatsApp fica no perfil, na seção Destaque. Saem também a linha "Vídeo completo no YouTube" e a menção ao vídeo como link; o vídeo pode aparecer no texto como fonte ("numa palestra que eu dei", "no vídeo de segunda").
+4. **Pergunta final opcional.** Quando tiver, é uma só, específica e fácil de responder. Não é obrigatória.
+5. **Hashtags:** de 0 a 3.
+6. **Um gancho atual por semana** (celular, 6x1, IA, volta das férias), sempre ligado a algo que o Manoel de fato falou. Nunca inventar notícia.
+7. **Volume:** no máximo 1 post por dia no LinkedIn pessoal. As outras rotinas que publicam no mesmo perfil (artigo às 9h, documento às 10h, vídeo às 13h, shorts) devem ser pausadas durante o teste. Isso é decisão do Manoel.
+8. **Arte:** continua a arte D+ até termos foto do Manoel para testar foto real contra arte.
+9. **Medição:** no fim de janeiro, comparar impressões, reações e comentários com os 90 dias anteriores. Até lá, tudo isso é hipótese, não dado.
